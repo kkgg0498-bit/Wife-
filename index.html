@@ -323,38 +323,8 @@ r.scrollIntoView({behavior:'smooth',block:'center'});
 }
 
 // ORIGINAL ROMANTIC INSTRUMENTAL TONES
-let audio=null,musicOn=false,musicTimer=null;
-async function startMusic(){
-const AC=window.AudioContext||window.webkitAudioContext;
-if(!AC)return;
-if(!audio)audio=new AC();
-await audio.resume();
-if(musicOn)return;
-musicOn=true;
-let master=audio.createGain();master.gain.value=.035;master.connect(audio.destination);
-const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];
-let i=0;
-function play(){
-if(!musicOn)return;
-let o=audio.createOscillator(),g=audio.createGain();
-o.type='sine';o.frequency.value=notes[i%notes.length];
-g.gain.setValueAtTime(.0001,audio.currentTime);
-g.gain.exponentialRampToValueAtTime(.8,audio.currentTime+.08);
-g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.65);
-o.connect(g);g.connect(master);o.start();o.stop(audio.currentTime+.7);
-i++;
-}
-play();musicTimer=setInterval(play,700);
-}
-async function toggleMusic(){
-if(!musicOn){
-await startMusic();
-document.getElementById('music').innerText='🎵 Music ON';
-}else{
-musicOn=false;clearInterval(musicTimer);
-if(audio)await audio.suspend();
-document.getElementById('music').innerText='🎵 Music OFF';
-}
+<audio controls src="https://drive.google.com/uc?id=1JxujgrOeNfl4k0SWP9Y-iVjCb5pGmVe1"></audio>
+  
 }
 </script>
 </body>

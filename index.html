@@ -1,355 +1,361 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ad1457">
-<title>Happy Birthday Anshu (छोटी) ❤️</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Anshu ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{--pink:#d81b60;--deep:#880e4f;--soft:#fff0f5;--gold:#e8bd55}
+:root{--pink:#e91e63;--dark:#880e4f;--light:#fff0f5;--gold:#ffd700}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Poppins, sans-serif;background:linear-gradient(145deg,#ffe3ed,#fff8fa 55%,#fce4ec);color:#42212f;text-align:center;min-height:100vh;padding-bottom:35px}
-header{padding:38px 16px 32px;background:linear-gradient(135deg,#880e4f,#d81b60,#f06292);color:white;border-radius:0 0 30px 30px;box-shadow:0 10px 28px #ad145744}
-header h1{font:700 clamp(2.5rem,9vw,3.6rem) 'Dancing Script',cursive;text-shadow:0 3px 8px #4a002b55}
-header p{margin-top:8px;font-size:.98rem}
-.section{width:min(92%,540px);margin:22px auto;padding:22px 18px;background:#ffffffed;border:1px solid #f8c7d8;border-radius:22px;box-shadow:0 8px 24px #8d17401a}
-h2{font-size:1.2rem;color:var(--deep);margin-bottom:15px}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.gallery img{width:100%;height:175px;object-fit:cover;border-radius:14px;border:3px solid #ffe0eb;box-shadow:0 4px 12px #7d17421c}
-.gallery img:first-child{grid-column:span 2;height:245px}
-.note{margin-top:13px;color:#795361;font-style:italic;font-size:.9rem}
-.gift-container{cursor:pointer;padding:20px 12px;background:#fff4f8;border:2px dashed var(--pink);border-radius:17px;user-select:none}
-.gift-box{font-size:4.8rem;display:inline-block;animation:bounce 1.8s infinite}
-@keyframes bounce{50%{transform:translateY(-9px)}}
-.gift-message{display:none;margin-top:14px;padding:17px;background:linear-gradient(135deg,#fce4ec,#f8bbd0);border-radius:13px;color:#760b40;line-height:1.8;animation:fade .6s}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.scratch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.scratch-card{height:125px;position:relative;overflow:hidden;border-radius:13px;background:#fff8e1;border:2px solid var(--gold);box-shadow:0 4px 12px #00000012;display:grid;place-items:center;padding:10px;color:#8a173e;font-size:.86rem;font-weight:600;line-height:1.5}
-.scratch-card canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
-.quiz-question{text-align:left;background:#fff8fb;padding:14px;border-radius:12px;margin:12px 0;border-left:4px solid var(--pink)}
-.quiz-question p{font-weight:600;font-size:.9rem;margin-bottom:10px}
-.btn-group{display:flex;gap:9px}
-.opt-btn{flex:1;padding:10px 5px;border:1px solid #e8cbd6;border-radius:9px;background:white;font:600 .85rem Poppins;cursor:pointer}
-.selected-yes{background:#2e7d32;color:white;border-color:#2e7d32}
-.selected-no{background:#c62828;color:white;border-color:#c62828}
-.action-btn{width:100%;padding:13px;margin-top:13px;border:0;border-radius:12px;background:linear-gradient(135deg,#d81b60,#880e4f);color:white;font:700 1rem Poppins;cursor:pointer;box-shadow:0 5px 14px #d81b6040}
-.share-btn{background:linear-gradient(135deg,#1976d2,#0d47a1)}
-#result-box{display:none;margin-top:18px;padding:18px;background:#e8f5e9;border:2px solid #81c784;border-radius:15px}
-.score-stats{display:flex;justify-content:space-around;gap:8px;margin:14px 0;font-weight:700;flex-wrap:wrap}
-footer{font-size:.78rem;color:#956879;margin:25px 12px}
-@media(max-width:360px){.gallery img{height:145px}.gallery img:first-child{height:210px}.section{padding:18px 13px}.opt-btn{font-size:.76rem}}
-
-/* Birthday opening fireworks */
-#fireworksIntro{position:fixed;inset:0;z-index:9999;background:radial-gradient(ellipse at bottom,#32102e 0%,#100b22 60%,#050611 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity 1s ease,visibility 1s ease}
-#fireworksIntro.hide{opacity:0;visibility:hidden;pointer-events:none}
-#fireworksCanvas{position:absolute;inset:0;width:100%;height:100%}
-.firework-copy{position:relative;z-index:2;padding:24px;color:#fff;text-shadow:0 2px 18px #ff4d9d;text-align:center;pointer-events:none}
-.firework-copy .small-line{font-size:clamp(.9rem,3vw,1.15rem);letter-spacing:2px;color:#ffd8e8}
-.firework-copy h1{font:700 clamp(2.8rem,11vw,5rem) 'Dancing Script',cursive;margin:12px 0;color:#fff1f7}
-.firework-copy p{font-size:1rem;line-height:1.7;color:#ffe3ef}
-#enterSurprise{position:relative;z-index:3;margin-top:22px;border:1px solid #ffe2a8;border-radius:999px;padding:13px 24px;background:linear-gradient(135deg,#fff0b8,#e8a8c5,#d81b60);color:#5b1035;font:700 1rem Poppins;box-shadow:0 0 25px #ff9acb88;cursor:pointer;pointer-events:auto}
-.firework-hint{font-size:.75rem!important;margin-top:12px;opacity:.8}
-.love-letter{display:none;text-align:left;line-height:1.9;background:linear-gradient(135deg,#fff8fb,#ffe5ee);padding:18px;border-radius:15px;border:1px solid #f3bfd0;margin-top:14px;animation:fade .7s}
-.letter-btn,.music-btn{border:1px solid #e8a9c0;background:#fff5f8;color:#9c174d;padding:11px 16px;border-radius:999px;font:600 .88rem Poppins;cursor:pointer;margin-top:10px}
-.final-surprise{background:linear-gradient(135deg,#7b123f,#c2185b,#ed6a9a);color:white}
-.final-surprise h2{color:white}
-.cake{font-size:4.5rem;animation:bounce 1.6s infinite}
-.final-message{font:700 2rem 'Dancing Script',cursive;margin:8px 0}
-.heart-float{position:fixed;bottom:-35px;z-index:0;pointer-events:none;animation:floatUp linear forwards;opacity:.7}
-@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
-.section,header,footer{position:relative;z-index:1}
-
+body{font-family:Poppins,sans-serif;text-align:center;background:linear-gradient(135deg,#ffe3ed,#fff8fa);color:#542238;overflow-x:hidden;padding-bottom:60px}
+header{padding:38px 12px;background:linear-gradient(135deg,#880e4f,#e91e63);color:white;border-radius:0 0 30px 30px;box-shadow:0 8px 25px #ad145744}
+header h1{font:700 2.8rem 'Dancing Script';margin-bottom:8px}
+.section{background:white;width:92%;max-width:550px;margin:23px auto;padding:21px;border-radius:20px;box-shadow:0 5px 20px #a21c4b20}
+h2{color:#ad1457;margin-bottom:14px;font-size:1.2rem}
+p{line-height:1.8}
+button{border:0;border-radius:12px;padding:12px 18px;background:linear-gradient(135deg,#e91e63,#880e4f);color:white;font-weight:bold;font-size:14px;margin-top:12px;cursor:pointer}
+button:active{transform:scale(.96)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:13px;border:3px solid #ffc1d5;cursor:pointer}
+.gallery img:first-child{grid-column:span 2;height:280px}
+.note{font-size:12px;color:#98647a;margin-top:10px}
+.gift{font-size:75px;cursor:pointer;animation:bounce 1.5s infinite}
+@keyframes bounce{50%{transform:translateY(-12px)}}
+.hidden{display:none}
+.promise{padding:14px;margin:10px 0;background:#fff0f5;border-radius:12px;text-align:left;line-height:1.8}
+.promise-number{display:inline-grid;place-items:center;background:#d81b60;color:white;width:30px;height:30px;border-radius:50%;margin-right:8px}
+.scratch{position:relative;background:#fff0c7;padding:28px 10px;margin:12px 0;border-radius:12px;overflow:hidden;min-height:100px;display:grid;place-items:center}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.quiz{padding:13px;background:#fff5f8;margin:12px 0;border-radius:12px;text-align:left}
+.quiz button{width:46%;font-size:13px}
+.selected{background:#388e3c}
+#result{display:none;background:#efffef;padding:15px;border-radius:12px;margin-top:15px}
+.final{background:linear-gradient(135deg,#880e4f,#e91e63);color:white}
+.final h2{color:white}
+#intro{position:fixed;inset:0;background:radial-gradient(#55102f,#080713);z-index:9999;color:white;display:grid;place-items:center;padding:20px}
+#intro h1{font:700 3rem 'Dancing Script';color:#ffd7e8}
+#fireworks{position:absolute;inset:0;width:100%;height:100%}
+.intro-content{z-index:2;max-width:500px}
+#photoViewer{display:none;position:fixed;inset:0;background:#160814ed;z-index:10000;align-items:center;justify-content:center;padding:15px}
+#photoViewer img{max-width:95%;max-height:85%;object-fit:contain;border:5px solid white;border-radius:15px}
+#music{position:fixed;bottom:12px;right:12px;z-index:2000;border-radius:30px}
+#petals,#balloons{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:500}
+.fall{position:absolute;top:-40px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:0}}
+.rise{position:absolute;bottom:-50px;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-110vh);opacity:0}}
+.hug{font-size:100px;animation:hug 1.4s infinite}
+@keyframes hug{50%{transform:scale(1.13)}}
+#cake{font-size:100px;animation:bounce 1.5s infinite}
+</style>
 </head>
 <body>
-<div id="fireworksIntro" aria-label="Birthday fireworks surprise">
-  <canvas id="fireworksCanvas"></canvas>
-  <div class="firework-copy">
-    <div class="small-line">✨ A SPECIAL SURPRISE FOR YOU ✨</div>
-    <h1>Happy Birthday,<br>Anshu! ❤️</h1>
-    <p>मेरी प्यारी छोटी के लिए आसमान भर खुशियाँ… 🎆</p>
-    <button id="enterSurprise">सरप्राइज खोलो ❤️</button>
-    <p class="firework-hint">आसमान में आतिशबाज़ी देखो और फिर सरप्राइज खोलो</p>
-  </div>
+
+<!-- OPENING FIREWORKS -->
+<div id="intro">
+<canvas id="fireworks"></canvas>
+<div class="intro-content">
+<h1>Happy Birthday Anshu ❤️</h1>
+<p>मेरी प्यारी छोटी के लिए आसमान भर खुशियाँ 🎆</p>
+<p>तुम्हारे लिए एक छोटा सा प्यार भरा सरप्राइज!</p>
+<button onclick="enterSite()">🎁 अपना सरप्राइज खोलो ❤️</button>
 </div>
+</div>
+
+<div id="petals"></div>
+<div id="balloons"></div>
+<button id="music" onclick="toggleMusic()">🎵 Music OFF</button>
+
 <header>
-  <h1>Happy Birthday, Anshu! 🎂</h1>
-  <p>मेरी प्यारी <b>“छोटी”</b> के नाम एक छोटा सा सरप्राइज ❤️</p>
+<h1>Happy Birthday Anshu! 🎂</h1>
+<p>मेरी प्यारी छोटी के नाम एक छोटा सा सरप्राइज ❤️</p>
+<p>तुम मेरी जिंदगी की सबसे खूबसूरत मुस्कान हो।</p>
 </header>
 
+<!-- PHOTO GALLERY -->
+<div class="section">
+<h2>📸 मेरी होने वाली जीवनसाथी की प्यारी मुस्कान</h2>
+<div class="gallery">
+<img src="https://i.ibb.co/GfhRFQQd/IMG-20261210-152403-231.jpg" alt="Anshu 1" onclick="viewPhoto(this.src)">
+<img src="https://i.ibb.co/H6204sg/IMG-20261210-152403-166.jpg" alt="Anshu 2" onclick="viewPhoto(this.src)">
+<img src="https://i.ibb.co/8L2pfY2S/IMG-20261210-152403-053.jpg" alt="Anshu 3" onclick="viewPhoto(this.src)">
+<img src="https://i.ibb.co/xST9fkd1/IMG-20261210-152403-304.jpg" alt="Anshu 4" onclick="viewPhoto(this.src)">
+<img src="https://i.ibb.co/v638nKw4/IMG-20261210-152403-021.jpg" alt="Anshu 5" onclick="viewPhoto(this.src)">
+</div>
+<p class="note">किसी तस्वीर पर टैप करके उसे बड़ा देखो ❤️</p>
+<p>तुम्हारी मुस्कान मेरी दुनिया की सबसे खूबसूरत चीज़ है, छोटी! ❤️</p>
+</div>
 
+<div id="photoViewer" onclick="this.style.display='none'">
+<img id="bigPhoto" alt="Anshu Photo">
+</div>
 
-<section class="section">
-  <h2>📸 मेरी होने वाली जीवनसाथी की प्यारी मुस्कान</h2>
-  https://ibb.co/j9pDHkk8
-https://ibb.co/F2W93M7
-https://ibb.co/G4kL8Hkb
-https://ibb.co/N6BDmvb9
-https://ibb.co/HftQ8kFT
-    <img src="photo5.jpg" alt="Anshu की प्यारी तस्वीर 5">
-  </div>
-  <p class="note">“तुम्हारी मुस्कान ही मेरी दुनिया की सबसे खूबसूरत चीज़ है, छोटी!”</p>
-</section>
+<!-- GIFT -->
+<div class="section">
+<h2>🎁 तुम्हारे लिए एक खास तोहफा</h2>
+<div class="gift" onclick="openGift()">🎁</div>
+<p>बॉक्स खोलने के लिए इस पर टैप करो!</p>
+<div id="giftMessage" class="hidden">
+<h2>💝 सरप्राइज मेरी जान!</h2>
+<p>मैं वादा करता हूँ कि तुम्हारी इज़्ज़त, तुम्हारे सपनों और तुम्हारी खुशियों का हमेशा ख्याल रखूँगा। मेरी ख्वाहिश है कि एक दिन तुम्हें अपनी जीवनसाथी बनाकर हमेशा अपने साथ रखूँ। तुम मेरे लिए बहुत खास हो छोटी! ❤️💍</p>
+</div>
+</div>
 
-<section class="section">
-  <h2>🎁 तुम्हारे लिए एक खास तोहफा</h2>
-  <div class="gift-container" id="giftContainer" role="button" tabindex="0" aria-label="सरप्राइज गिफ्ट खोलें">
-    <div class="gift-box" id="giftIcon">🎁</div>
-    <p id="giftPrompt" style="font-weight:600;color:#d81b60">बॉक्स खोलने के लिए यहाँ टैप करें!</p>
-    <div class="gift-message" id="giftMsg">
-      🎉 सरप्राइज, मेरी जान! 🎉<br><br>
-      इस जन्मदिन पर मैं तुमसे वादा करता हूँ कि हर खुशी और मुश्किल में तुम्हारा साथ निभाऊँगा। बहुत जल्द तुम्हें अपनी पत्नी बनाकर हमेशा के लिए अपने पास रखने का सपना है। तुम सिर्फ मेरी गर्लफ्रेंड नहीं, मेरी पूरी ज़िंदगी हो, छोटी! ❤️💍
-    </div>
-  </div>
-</section>
+<!-- FLOWERS -->
+<div class="section">
+<h2>🌹 तुम्हारे लिए फूलों की बारिश</h2>
+<p>इस बटन को दबाओ और अपने लिए गुलाब बरसते देखो।</p>
+<button onclick="flowerRain()">🌸 फूल बरसाओ</button>
+</div>
 
-<section class="section">
-  <h2>💌 सिर्फ मेरी छोटी के लिए एक चिट्ठी</h2>
-  <p style="font-size:.88rem;color:#795361">कुछ बातें हैं जो शायद मैं हर रोज़ कह नहीं पाता…</p>
-  <button class="letter-btn" id="letterToggle">मेरी दिल की बात पढ़ो ❤️</button>
-  <div class="love-letter" id="loveLetter">
-    <p><b>मेरी प्यारी छोटी,</b></p>
-    <p>तुम मेरी ज़िंदगी का वो खूबसूरत हिस्सा हो जिसकी वजह से साधारण दिन भी खास लगने लगते हैं। तुम्हारी मुस्कान मेरे चेहरे पर खुशी ले आती है और तुम्हारा साथ मुझे हिम्मत देता है।</p>
-    <p>मैं यह नहीं कहूँगा कि हमारी ज़िंदगी में कभी मुश्किलें नहीं आएँगी, लेकिन इतना वादा ज़रूर करता हूँ कि हर मुश्किल में तुम्हारी बात सुनूँगा, तुम्हारी इज़्ज़त करूँगा और तुम्हारा हाथ थामे रखने की पूरी कोशिश करूँगा।</p>
-    <p>मेरा सपना है कि एक दिन हम दोनों अपने छोटे-से संसार में ढेर सारी खुशियाँ, हँसी और खूबसूरत यादें बनाएँ।</p>
-    <p style="text-align:right;font:700 1.5rem 'Dancing Script',cursive;color:#ad1457">हमेशा तुम्हारा ❤️</p>
-  </div>
-</section>
+<!-- SEVEN PROMISES -->
+<div class="section">
+<h2>💍 छोटी से किए मेरे सात प्यारे वादे</h2>
+<div id="promiseBox" class="promise">
+<span class="promise-number">1</span>
+मैं हमेशा तुम्हारी बात सुनूँगा और तुम्हारी भावनाओं की इज़्ज़त करूँगा।
+</div>
+<button onclick="nextPromise()">अगला वादा खोलो ❤️</button>
+<p id="promiseCount" class="note">1 / 7 वादे खुले</p>
+</div>
 
-<section class="section">
-  <h2>✨ स्क्रैच करो और सरप्राइज देखो</h2>
-  <p style="font-size:.83rem;color:#795361;margin-bottom:12px">उंगली या माउस से कार्ड को घिसकर अपना गिफ्ट पढ़ें:</p>
-  <div class="scratch-grid">
-    <div class="scratch-card"><span>🍽️ एक खास कैंडललाइट डिनर डेट सिर्फ तुम्हारे साथ!</span><canvas class="scratch-canvas" aria-label="स्क्रैच कार्ड 1"></canvas></div>
-    <div class="scratch-card"><span>🍦 आधी रात को आइसक्रीम और लॉन्ग ड्राइव!</span><canvas class="scratch-canvas" aria-label="स्क्रैच कार्ड 2"></canvas></div>
-    <div class="scratch-card"><span>💍 सात जन्मों तक हर सुख-दुख में साथ निभाने का वादा!</span><canvas class="scratch-canvas" aria-label="स्क्रैच कार्ड 3"></canvas></div>
-    <div class="scratch-card"><span>🛍️ तुम्हारी पसंद का सबसे प्यारा बर्थडे गिफ्ट!</span><canvas class="scratch-canvas" aria-label="स्क्रैच कार्ड 4"></canvas></div>
-  </div>
-</section>
+<!-- BALLOONS -->
+<div class="section">
+<h2>🎈 खुशियों वाले गुब्बारे</h2>
+<p>तुम्हारे लिए आसमान में ढेर सारी खुशियाँ भेज रहा हूँ।</p>
+<button onclick="releaseBalloons()">🎈 गुब्बारे उड़ाओ</button>
+</div>
 
-<section class="section">
-  <h2>💍 हमारे रिश्ते और शादी का खास क्विज़</h2>
-  <p style="font-size:.83rem;color:#795361;margin-bottom:12px">छोटी, इन 10 सवालों के जवाब “हाँ” या “ना” में दो:</p>
-  <div id="quiz-container"></div>
-  <button class="action-btn" id="submitQuiz">मेरा रिकॉर्ड देखें ❤️</button>
-  <div id="result-box" aria-live="polite">
-    <h3 style="color:#2e7d32">🎊 छोटी का प्यार और शादी स्कोरकार्ड 🎊</h3>
-    <div class="score-stats">
-      <span style="color:#2e7d32">✅ हाँ (Yes): <span id="yes-count">0</span></span>
-      <span style="color:#c62828">❌ ना (No): <span id="no-count">0</span></span>
-    </div>
-    <p id="result-summary" style="font-size:.9rem;margin-bottom:10px"></p>
-    <button class="action-btn share-btn" id="shareResult">🔗 रिजल्ट कॉपी करके शेयर करें</button>
-    <p id="copy-status" style="font-size:.8rem;color:#1976d2;margin-top:9px"></p>
-  </div>
-</section>
-<section class="section final-surprise">
-  <h2>🎂 आखिरी सरप्राइज</h2>
-  <div class="cake" id="birthdayCake">🎂</div>
-  <p style="font-weight:600">छोटी, यह केक तुम्हारे नाम…</p>
-  <button class="letter-btn" id="celebrateBtn" style="background:#fff;color:#9c174d;border:0">यहाँ टैप करके जश्न मनाओ ✨</button>
-  <div id="birthdayWish" style="display:none;margin-top:15px;line-height:1.8">
-    <div class="final-message">Happy Birthday, Anshu! ❤️</div>
-    <p>मेरी प्यारी छोटी, तुम्हारी हर सुबह मुस्कान से भरी हो, हर सपना पूरा हो और तुम्हारी ज़िंदगी प्यार व खुशियों से चमकती रहे।</p>
-    <p style="font-size:2rem;margin-top:8px">🤗 💖 🥰</p>
-    <p><b>तुम हमेशा खुश रहो — यही मेरी सबसे प्यारी दुआ है।</b></p>
-  </div>
-</section>
-<footer>बनाया है सिर्फ तुम्हारे लिए, छोटी ❤️</footer>
+<!-- SCRATCH CARDS -->
+<div class="section">
+<h2>✨ स्क्रैच करो और सरप्राइज देखो</h2>
+<p class="note">उंगली से कार्ड को घिसकर अपना गिफ्ट पढ़ो।</p>
+<div class="scratch">🍽️ एक खास कैंडललाइट डिनर डेट सिर्फ तुम्हारे साथ!<canvas></canvas></div>
+<div class="scratch">🍦 आधी रात को आइसक्रीम और लॉन्ग ड्राइव!<canvas></canvas></div>
+<div class="scratch">💍 सात जन्मों तक साथ निभाने का वादा!<canvas></canvas></div>
+<div class="scratch">🎁 तुम्हारी पसंद का सबसे प्यारा बर्थडे गिफ्ट!<canvas></canvas></div>
+</div>
+
+<!-- LOVE LETTER -->
+<div class="section">
+<h2>💌 मेरी तरफ से एक प्यार भरा खत</h2>
+<button onclick="document.getElementById('letter').classList.toggle('hidden')">मेरा खत खोलो ❤️</button>
+<div id="letter" class="hidden">
+<p>मेरी प्यारी छोटी,<br>
+तुम मेरी जिंदगी का बहुत खूबसूरत हिस्सा हो। मैं चाहता हूँ कि तुम्हारी हर खुशी में शामिल रहूँ। हमारे बीच चाहे कितनी भी दूरी हो, मेरा प्यार और सम्मान हमेशा तुम्हारे साथ रहेगा। तुम्हारी मुस्कान कभी कम न हो। जन्मदिन की ढेर सारी शुभकामनाएँ! ❤️</p>
+</div>
+</div>
+
+<!-- VIRTUAL HUG -->
+<div class="section">
+<h2>🤗 मेरी तरफ से एक प्यारा सा Virtual Hug</h2>
+<div class="hug">🫂</div>
+<p>काश अभी तुम्हारे पास होता और तुम्हें कसकर गले लगा पाता।</p>
+<p><b>दूर हूँ, लेकिन मेरा प्यार हमेशा तुम्हारे साथ है, छोटी। ❤️</b></p>
+</div>
+
+<!-- QUIZ -->
+<div class="section">
+<h2>💍 हमारे रिश्ते और शादी का खास क्विज़</h2>
+<p>छोटी, इन सवालों के जवाब हाँ या ना में दो।</p>
+<div id="quiz"></div>
+<button onclick="showResult()">मेरा रिजल्ट देखो ❤️</button>
+<div id="result"></div>
+</div>
+
+<!-- FINAL BIRTHDAY -->
+<div class="section final">
+<h2>🎂 आखिरी सरप्राइज</h2>
+<div id="cake">🎂</div>
+<h1 style="font:700 2.6rem 'Dancing Script'">Happy Birthday Anshu ❤️</h1>
+<p>मेरी प्यारी छोटी, हमेशा मुस्कुराती रहना।</p>
+<p>तुम्हारी हर खुशी मेरे लिए खास है। ❤️</p>
+<p>ढेर सारा प्यार और एक प्यारा सा Hug 🤗</p>
+<button onclick="flowerRain();releaseBalloons()">🎉 फिर से जश्न मनाओ!</button>
+</div>
+
+<footer style="padding:20px">Made with ❤️ just for Anshu</footer>
 
 <script>
+// FIREWORKS
+const fc=document.getElementById('fireworks'),ctx=fc.getContext('2d');
+let particles=[];
+function resize(){fc.width=innerWidth;fc.height=innerHeight}
+resize();window.addEventListener('resize',resize);
+function burst(){
+let x=Math.random()*fc.width,y=Math.random()*fc.height*.65;
+for(let i=0;i<55;i++){
+let a=Math.PI*2*i/55,s=1+Math.random()*4;
+particles.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:65,color:['#ff6ca8','#ffd166','#ffffff','#a6e3ff'][i%4]});
+}}
+function animate(){
+ctx.fillStyle='rgba(5,5,20,.20)';ctx.fillRect(0,0,fc.width,fc.height);
+if(Math.random()<.065)burst();
+particles.forEach(p=>{
+p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.life--;
+ctx.globalAlpha=Math.max(0,p.life/65);ctx.fillStyle=p.color;ctx.fillRect(p.x,p.y,3,3);
+});
+ctx.globalAlpha=1;
+particles=particles.filter(p=>p.life>0);
+requestAnimationFrame(animate);
+}
+animate();
+
+function enterSite(){
+document.getElementById('intro').style.display='none';
+startMusic();
+}
+
+// GIFT
 function openGift(){
-  document.getElementById('giftIcon').textContent='💝';
-  document.getElementById('giftIcon').style.animation='none';
-  document.getElementById('giftPrompt').style.display='none';
-  document.getElementById('giftMsg').style.display='block';
+document.getElementById('giftMessage').classList.remove('hidden');
 }
-const gift=document.getElementById('giftContainer');
-gift.addEventListener('click',openGift);
-gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}});
 
-// Scratch cards use pointer events, so touch and mouse both work.
-document.querySelectorAll('.scratch-canvas').forEach(canvas=>{
-  const ctx=canvas.getContext('2d');
-  const card=canvas.parentElement;
-  function paintCover(){
-    const rect=card.getBoundingClientRect();
-    const dpr=Math.max(1,window.devicePixelRatio||1);
-    canvas.width=Math.round(rect.width*dpr);
-    canvas.height=Math.round(rect.height*dpr);
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    ctx.globalCompositeOperation='source-over';
-    ctx.fillStyle='#d81b60';
-    ctx.fillRect(0,0,rect.width,rect.height);
-    ctx.fillStyle='#fff';
-    ctx.font='600 14px Poppins, sans-serif';
-    ctx.textAlign='center';
-    ctx.textBaseline='middle';
-    ctx.fillText('✨ स्क्रैच करें ✨',rect.width/2,rect.height/2);
-  }
-  paintCover();
-  let drawing=false;
-  function erase(e){
-    if(!drawing)return;
-    const rect=canvas.getBoundingClientRect();
-    const x=e.clientX-rect.left, y=e.clientY-rect.top;
-    ctx.globalCompositeOperation='destination-out';
-    ctx.beginPath();ctx.arc(x,y,19,0,Math.PI*2);ctx.fill();
-  }
-  canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);erase(e);});
-  canvas.addEventListener('pointermove',erase);
-  ['pointerup','pointercancel','lostpointercapture'].forEach(type=>canvas.addEventListener(type,()=>drawing=false));
-  window.addEventListener('resize',()=>{if(canvas.dataset.scratched!=='yes')paintCover();});
-  canvas.addEventListener('pointermove',()=>{canvas.dataset.scratched='yes';},{once:true});
-});
+// PHOTO ZOOM
+function viewPhoto(src){
+document.getElementById('bigPhoto').src=src;
+document.getElementById('photoViewer').style.display='flex';
+}
 
-const questions=[
-"क्या हम घर के फैसलों में हमेशा एक-दूसरे की बात सुनेंगे?",
-"क्या हमने आने वाले सालों के लिए एक जैसी योजनाएँ बनाई हैं?",
-"क्या हम मुश्किल वक्त में एक-दूसरे का सबसे बड़ा सहारा बनेंगे?",
-"क्या हम शादी के बाद भी रोज़ जताएँगे कि हम एक-दूसरे से कितना प्यार करते हैं?",
-"क्या हम छोटी-मोटी नोकझोंक को प्यार से सुलझाएँगे?",
-"क्या एक-दूसरे पर हमारा भरोसा हमेशा अटूट रहेगा?",
-"क्या हम दोनों परिवारों को समान सम्मान और प्यार देंगे?",
-"क्या हमारी छोटी-छोटी खुशियाँ भी एक-दूसरे से जुड़ी हैं?",
-"क्या हम एक-दूसरे के फैसलों और सपनों का सम्मान करेंगे?",
-"क्या तुम जीवन के हर मोड़ पर मेरा साथ निभाने के लिए तैयार हो?"
+// SEVEN PROMISES
+const promises=[
+'मैं हमेशा तुम्हारी बात सुनूँगा और तुम्हारी भावनाओं की इज़्ज़त करूँगा।',
+'तुम्हारे सपनों को पूरा करने में तुम्हारा साथ दूँगा।',
+'गुस्से में भी तुम्हें नीचा नहीं दिखाऊँगा; हर बात प्यार से सुलझाऊँगा।',
+'तुम्हारी मुस्कान की वजह बनने और उदासी में तुम्हारा सहारा बनने की कोशिश करूँगा।',
+'तुम्हारे परिवार और अपने परिवार का सम्मान करूँगा।',
+'तुम्हारे भरोसे की हमेशा कद्र करूँगा और ईमानदार रहूँगा।',
+'हर नए दिन तुम्हें चुनूँगा और तुम्हारा साथ निभाने की कोशिश करूँगा। ❤️'
 ];
-const answers=Array(questions.length).fill(null);
-const quiz=document.getElementById('quiz-container');
-questions.forEach((question,i)=>{
-  const wrap=document.createElement('div');wrap.className='quiz-question';
-  const p=document.createElement('p');p.textContent=(i+1)+'. '+question;wrap.appendChild(p);
-  const group=document.createElement('div');group.className='btn-group';
-  ['yes','no'].forEach(choice=>{
-    const b=document.createElement('button');b.type='button';b.className='opt-btn';
-    b.textContent=choice==='yes'?'हाँ (Yes) ❤️':'ना (No) 🙈';
-    b.addEventListener('click',()=>{
-      answers[i]=choice;
-      group.querySelectorAll('button').forEach(x=>x.className='opt-btn');
-      b.classList.add(choice==='yes'?'selected-yes':'selected-no');
-    });
-    group.appendChild(b);
-  });
-  wrap.appendChild(group);quiz.appendChild(wrap);
-});
-let finalYes=0,finalNo=0;
-document.getElementById('submitQuiz').addEventListener('click',()=>{
-  if(answers.includes(null)){alert('छोटी, पहले सभी 10 सवालों के जवाब तो दे दो! 😊');return;}
-  finalYes=answers.filter(a=>a==='yes').length;finalNo=10-finalYes;
-  document.getElementById('yes-count').textContent=finalYes;
-  document.getElementById('no-count').textContent=finalNo;
-  document.getElementById('result-summary').textContent=finalYes>=8
-    ?'वाह! हम दोनों एक-दूसरे को समझने और साथ निभाने की अच्छी राह पर हैं। अब बस प्यार और समझदारी से आगे बढ़ना है! 💍❤️'
-    :'कोई बात नहीं! हर रिश्ते में बातचीत और समझ ज़रूरी है। हम प्यार से हर बात समझेंगे। ❤️';
-  document.getElementById('result-box').style.display='block';
-  document.getElementById('result-box').scrollIntoView({behavior:'smooth',block:'center'});
-});
-document.getElementById('shareResult').addEventListener('click',async()=>{
-  const url=window.location.href.split('?')[0];
-  const text=`🎂 Anshu (छोटी) का बर्थडे और शादी क्विज़ रिजल्ट:\n✅ हाँ: ${finalYes}/10\n❌ ना: ${finalNo}/10\nलिंक: ${url}?yes=${finalYes}&no=${finalNo}`;
-  const status=document.getElementById('copy-status');
-  try{await navigator.clipboard.writeText(text);status.textContent='✅ रिजल्ट और लिंक कॉपी हो गया! WhatsApp पर पेस्ट करके भेजें।';}
-  catch(e){status.textContent='नीचे दिए गए टेक्स्ट को कॉपी करें: '+text;}
-});
-const params=new URLSearchParams(location.search);
-if(params.has('yes')&&params.has('no')){
-  const y=Number(params.get('yes')),n=Number(params.get('no'));
-  if(Number.isInteger(y)&&Number.isInteger(n)&&y>=0&&y<=10&&n>=0&&n<=10&&y+n===10){
-    document.getElementById('yes-count').textContent=y;
-    document.getElementById('no-count').textContent=n;
-    document.getElementById('result-summary').textContent='यह Anshu (छोटी) द्वारा शेयर किया गया रिकॉर्ड है! ❤️';
-    document.getElementById('result-box').style.display='block';
-  }
+let promiseIndex=0;
+function nextPromise(){
+if(promiseIndex<6)promiseIndex++;
+document.getElementById('promiseBox').innerHTML='<span class="promise-number">'+(promiseIndex+1)+'</span>'+promises[promiseIndex];
+document.getElementById('promiseCount').innerText=(promiseIndex+1)+' / 7 वादे खुले';
 }
 
-// Reveal the personal letter.
-document.getElementById('letterToggle').addEventListener('click',()=>{
-  const letter=document.getElementById('loveLetter');
-  const opening=letter.style.display!=='block';
-  letter.style.display=opening?'block':'none';
-  document.getElementById('letterToggle').textContent=opening?'चिट्ठी बंद करें':'मेरी दिल की बात पढ़ो ❤️';
+// FLOWERS
+function flowerRain(){
+for(let i=0;i<55;i++){
+let e=document.createElement('span');e.className='fall';
+e.innerText=['🌹','🌸','🌺','💮'][i%4];
+e.style.left=Math.random()*100+'vw';
+e.style.fontSize=(18+Math.random()*18)+'px';
+e.style.animationDuration=(3+Math.random()*4)+'s';
+document.getElementById('petals').appendChild(e);
+setTimeout(()=>e.remove(),8000);
+}
+}
+
+// BALLOONS
+function releaseBalloons(){
+for(let i=0;i<25;i++){
+let e=document.createElement('span');e.className='rise';
+e.innerText=['🎈','💗','💖'][i%3];
+e.style.left=Math.random()*100+'vw';
+e.style.fontSize=(30+Math.random()*20)+'px';
+e.style.animationDuration=(5+Math.random()*4)+'s';
+document.getElementById('balloons').appendChild(e);
+setTimeout(()=>e.remove(),10000);
+}
+}
+
+// SCRATCH CARDS
+document.querySelectorAll('.scratch canvas').forEach(c=>{
+let box=c.parentElement,w=box.clientWidth,h=box.clientHeight;
+c.width=w;c.height=h;
+let g=c.getContext('2d');
+g.fillStyle='#d81b60';g.fillRect(0,0,w,h);
+g.fillStyle='white';g.font='bold 16px Poppins';g.textAlign='center';
+g.fillText('✨ SCRATCH HERE ✨',w/2,h/2+5);
+let draw=false;
+function erase(e){
+if(!draw)return;
+e.preventDefault();
+let r=c.getBoundingClientRect(),t=e.touches?e.touches[0]:e;
+g.globalCompositeOperation='destination-out';
+g.beginPath();
+g.arc((t.clientX-r.left)*c.width/r.width,(t.clientY-r.top)*c.height/r.height,23,0,Math.PI*2);
+g.fill();
+}
+c.addEventListener('pointerdown',e=>{draw=true;erase(e)});
+c.addEventListener('pointermove',erase);
+window.addEventListener('pointerup',()=>draw=false);
+c.addEventListener('pointercancel',()=>draw=false);
 });
 
-// Final birthday celebration with lightweight floating hearts.
-document.getElementById('celebrateBtn').addEventListener('click',()=>{
-  document.getElementById('birthdayWish').style.display='block';
-  document.getElementById('birthdayCake').textContent='🎂✨';
-  for(let i=0;i<24;i++){
-    const heart=document.createElement('span');
-    heart.className='heart-float';
-    heart.textContent=['💖','💕','❤️','✨','🌸'][i%5];
-    heart.style.left=(Math.random()*100)+'vw';
-    heart.style.fontSize=(18+Math.random()*18)+'px';
-    heart.style.animationDuration=(3+Math.random()*3)+'s';
-    document.body.appendChild(heart);
-    setTimeout(()=>heart.remove(),6500);
-  }
+// QUIZ
+const questions=[
+'क्या हम हमेशा एक-दूसरे की बात सुनेंगे?',
+'क्या हम मुश्किल समय में एक-दूसरे का साथ देंगे?',
+'क्या हम एक-दूसरे के सपनों का सम्मान करेंगे?',
+'क्या हम दोनों परिवारों को सम्मान देंगे?',
+'क्या हम हर समस्या प्यार से सुलझाएँगे?',
+'क्या हम एक-दूसरे पर भरोसा रखेंगे?',
+'क्या तुम मेरे साथ जीवन बिताने का सपना देखती हो?'
+];
+let answers=Array(questions.length).fill(null);
+const quiz=document.getElementById('quiz');
+questions.forEach((q,i)=>{
+let d=document.createElement('div');d.className='quiz';
+let p=document.createElement('p');p.innerText=(i+1)+'. '+q;d.appendChild(p);
+['हाँ ❤️','ना 🙈'].forEach((v,j)=>{
+let b=document.createElement('button');b.innerText=v;
+b.onclick=()=>{
+answers[i]=j===0?'yes':'no';
+[...d.querySelectorAll('button')].forEach(x=>x.classList.remove('selected'));
+b.classList.add('selected');
+};
+d.appendChild(b);
 });
+quiz.appendChild(d);
+});
+function showResult(){
+if(answers.includes(null)){alert('छोटी, पहले सभी सवालों के जवाब दो 😊');return;}
+let yes=answers.filter(x=>x==='yes').length,no=answers.length-yes;
+let r=document.getElementById('result');
+r.style.display='block';
+r.innerHTML='✅ हाँ: '+yes+'<br>❌ ना: '+no+'<br><br>'+
+(yes>=5?'वाह! हमारे सपने कितने खूबसूरत हैं! ❤️':'हर बात प्यार से समझेंगे। ❤️');
+r.scrollIntoView({behavior:'smooth',block:'center'});
+}
 
-
-// Full-screen opening fireworks: runs as soon as the link is opened.
-(()=>{
-  const intro=document.getElementById('fireworksIntro');
-  const canvas=document.getElementById('fireworksCanvas');
-  const ctx=canvas.getContext('2d');
-  let w=0,h=0,raf=0,particles=[],rockets=[],running=true;
-  const colors=['#ff4d8d','#ffd166','#fff2a6','#9bf6ff','#cdb4ff','#ffffff','#ff9f1c'];
-  function resize(){
-    const dpr=Math.min(window.devicePixelRatio||1,2);
-    w=window.innerWidth;h=window.innerHeight;
-    canvas.width=Math.floor(w*dpr);canvas.height=Math.floor(h*dpr);
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-  }
-  window.addEventListener('resize',resize);resize();
-  function burst(x,y){
-    const color=colors[Math.floor(Math.random()*colors.length)];
-    const count=65+Math.floor(Math.random()*45);
-    for(let i=0;i<count;i++){
-      const angle=Math.PI*2*i/count+Math.random()*.08;
-      const speed=1.1+Math.random()*4.2;
-      particles.push({x,y,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,
-        life:65+Math.random()*35,max:100,size:1.2+Math.random()*2.1,color,
-        glitter:Math.random()>.72});
-    }
-  }
-  function launch(){
-    rockets.push({x:w*(.12+Math.random()*.76),y:h+10,
-      vx:(Math.random()-.5)*1.8,vy:-(7+Math.random()*3),
-      target:h*(.16+Math.random()*.42),color:colors[Math.floor(Math.random()*colors.length)]});
-  }
-  function frame(){
-    if(!running)return;
-    ctx.fillStyle='rgba(5,6,17,0.22)';ctx.fillRect(0,0,w,h);
-    if(Math.random()<.075)launch();
-    rockets=rockets.filter(r=>{
-      r.x+=r.vx;r.y+=r.vy;r.vy+=.045;
-      ctx.beginPath();ctx.fillStyle=r.color;ctx.arc(r.x,r.y,2.2,0,Math.PI*2);ctx.fill();
-      if(r.y<=r.target||r.vy>=0){burst(r.x,r.y);return false;}return true;
-    });
-    particles=particles.filter(p=>{
-      p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.vx*=.992;p.vy*=.992;p.life--;
-      const alpha=Math.max(0,p.life/p.max);
-      ctx.globalAlpha=alpha;ctx.fillStyle=p.color;
-      ctx.beginPath();ctx.arc(p.x,p.y,p.size*(p.glitter?(.65+Math.random()):1),0,Math.PI*2);ctx.fill();
-      return p.life>0;
-    });
-    ctx.globalAlpha=1;
-    raf=requestAnimationFrame(frame);
-  }
-  // Several immediate bursts ensure fireworks are visible from the first moment.
-  frame();
-  setTimeout(()=>{if(running)burst(w*.22,h*.34);},180);
-  setTimeout(()=>{if(running)burst(w*.76,h*.28);},520);
-  setTimeout(()=>{if(running)burst(w*.5,h*.2);},900);
-  document.getElementById('enterSurprise').addEventListener('click',()=>{
-    intro.classList.add('hide');
-    setTimeout(()=>{running=false;cancelAnimationFrame(raf);},1100);
-  });
-})();
-
+// ORIGINAL ROMANTIC INSTRUMENTAL TONES
+let audio=null,musicOn=false,musicTimer=null;
+async function startMusic(){
+const AC=window.AudioContext||window.webkitAudioContext;
+if(!AC)return;
+if(!audio)audio=new AC();
+await audio.resume();
+if(musicOn)return;
+musicOn=true;
+let master=audio.createGain();master.gain.value=.035;master.connect(audio.destination);
+const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];
+let i=0;
+function play(){
+if(!musicOn)return;
+let o=audio.createOscillator(),g=audio.createGain();
+o.type='sine';o.frequency.value=notes[i%notes.length];
+g.gain.setValueAtTime(.0001,audio.currentTime);
+g.gain.exponentialRampToValueAtTime(.8,audio.currentTime+.08);
+g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.65);
+o.connect(g);g.connect(master);o.start();o.stop(audio.currentTime+.7);
+i++;
+}
+play();musicTimer=setInterval(play,700);
+}
+async function toggleMusic(){
+if(!musicOn){
+await startMusic();
+document.getElementById('music').innerText='🎵 Music ON';
+}else{
+musicOn=false;clearInterval(musicTimer);
+if(audio)await audio.suspend();
+document.getElementById('music').innerText='🎵 Music OFF';
+}
+}
 </script>
 </body>
 </html>
